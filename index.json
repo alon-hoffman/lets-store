@@ -66,7 +66,7 @@
       "repo": "https://github.com/alon-hoffman/lets-unique-test.git",
       "path": "",
       "ref": "main",
-      "sha": "6f140d1e8bb44854049321bf498cb1a71761efff",
+      "sha": "4b2fbe8b346a680e18555a51f40587d09660da02",
       "manifestSha256": "6ac45e162ee7a487085cdd8d6bffdd20ee63dbd43e1afec99d5a0ed1261150a5",
       "verified": false,
       "tags": ["testing", "verification", "experiments", "developer-tools", "natural-language"],
